@@ -1,6 +1,3 @@
--- language: Lua, file: auto_door.lua
--- *Door-Toggle (einmaliger Zyklus) + Teleport-Button*
-
 local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/maximchinazesov-beep/dusk_library/main/dist/lib.lua"))()
 
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
